@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Dashboard.css">
+</head>
+<body>
+   
+    <div id="menu"></div>
+   
+
+   <section id="meteo">
+
+    <div id="name_date">
+    <h1 id="name"> Bonjour </h1>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/locale/fr.js"></script>
+    <br>
+    <h4>Voici un aperçu de votre production aujourd'hui.</h4>
+    <h5 id="date"></h5>
+
+
+    <!--   Méteo  -->
+       <div class="weather">
+
+    <div class="leftWeather">
+
+        <img id="icon">
+
+        <div>
+
+            <div class="location">
+                <p>Farm Location</p>
+                <h3 id="city">Agadir, Morocco</h3>
+            </div>
+
+            <h2 id="temperature">25°C</h2>
+
+            <p class="status">Ensoleillée</p>
+
+        </div>
+
+    </div>
+
+    <div class="info">
+
+        <div class="box">
+            <p>💧</p>
+            <p id="humidity">75%</p>
+            <span>Humidity</span>
+        </div>
+
+        <div class="box">
+            <p>💨</p>
+            <p id="wind">8 km/h</p>
+            <span>Wind</span>
+        </div>
+
+        <div class="box">
+             <p>🌡️</p>
+            <p id="low">22°C</p>
+            <span>Low</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+    <!--Information de farme-->
+    
+    </div>
+    <section id="container_1">
+
+        <div class="box_0">
+            <img id="img1" src="../../image/re_prevue.png">
+            <p class="Titre">Récolte <br>prévue</p>
+            <p class="nombre"> 120 </p>
+           <p class="cmt">Récoltes planifiées</p>
+           <img src="../../image/augmentation.png" class="img2">
+            
+        </div>
+
+        <div class="box_0">
+            <img id="img1" src="../../image/re_terminer.png">
+            <p class="Titre">Récolte <br>Términée</p>
+            <p class="nombre"> 36 </p>
+            <p class="cmt">Récoltes complétées</p>
+            <img src="../../image/acceptation.png" class="img2">
+            
+        </div>
+
+        <div class="box_0">
+            <img id="img1" src="../../image/Lots_cree.png">
+            <p class="Titre">Lots <br>crées</p>
+            <p class="nombre"> 4 </p>
+            <p class="cmt">Lots enregistrées</p>
+            <img src="../../image/ajouter.png" class="img2">
+        </div>
+
+        <div class="box_0">
+            <img id="img1" src="../../image/lots_attent.png">
+            <p class="Titre">Lots en <br>attentes</p>
+            <p class="nombre"> 120 </p>
+           <p class="cmt">En attentes de traitement</p>
+           <img src="../../image/attente.png" class="img2">
+        </div>
+
+
+    </section>
+
+
+    <section id="graph_1">
+     
+        
+    <!-- graphe chronique -->
+
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <div id="Chart_1">
+    <p>Production hebdomadaire par catégorie</p>
+    <div id="productionChart_1"></div></div>
+
+
+    <!-- graphe circulaire-->
+    <div id="Circle">
+       <p>Répartition des cultures</p>
+        <div id="cropChart"></div>
+    </div>
+    </section >
+
+
+    <section id="graph_2">
+    
+    <!-- graphe chronique 2-->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <div id="Chart_2">
+    <p>Monthly Production vs Target</p>
+    <canvas id="productionChart_2"></canvas>
+    </div>
+
+
+    
+
+     <!-- graphe chronique 3-->
+    <div id="Chart_3">
+        <p>Harvest Progress (6 Weeks)</p><br>
+    <canvas id="harvestChart"></canvas>
+
+    </div>
+
+    </section>
+
+
+    
+
+
+ <script src="Dashboard.js"></script>
+</body>
+</html>

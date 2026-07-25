@@ -1,0 +1,179 @@
+/*----------------- Méteo -----------------------------------*/
+.weather{
+    width:830px;
+    height:285px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-image:url("nature.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border-radius:28px;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+    color:#fff;
+    overflow:hidden;
+    position:relative;
+    margin-left:430px;
+    margin-top:-280px;
+}
+
+.weather::before{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    top:-140px;
+    right:-120px;
+}
+
+.weather::after{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    left:-90px;
+    bottom:-90px;
+}
+
+.leftWeather{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    z-index:2;
+}
+
+#icon{
+    width:80px;
+    height:80px;
+    margin-top:-100px;
+}
+
+.location p{
+    font-size:16px;
+    color:rgba(255,255,255,.75);
+   
+}
+
+.location h3{
+    font-size:34px;
+    font-weight:700;
+}
+
+#temperature{
+    font-size:72px;
+    font-weight:300;
+    line-height:1;
+    margin-top:15px;
+}
+
+.status{
+    font-size:24px;
+    color:rgba(255,255,255,.85);
+    margin-top:10px;
+}
+
+.info{
+    display:flex;
+    gap:18px;
+    z-index:2;
+}
+
+.box{
+    width:130px;
+    height:145px;
+    border-radius:22px;
+    background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.35s;
+}
+
+.box:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,.20);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.box i{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.box p:nth-child(2){
+    font-size:28px;
+    font-weight:700;
+}
+
+.box span{
+    margin-top:8px;
+    font-size:15px;
+    color:rgba(255,255,255,.75);
+}
+#name_date{
+   margin-top:120px;
+   margin-left:10px;
+
+
+}
+#today{
+    font-size:20px;
+    margin-top:10px;
+    font-weight:550;
+
+}
+#Lieu{
+    margin-top:20px;
+    margin-left:70px;
+    font-size:20px;
+    font-weight:700;
+}
+    .clock{
+
+   
+    width:380px;
+    padding:20px;
+
+    background:linear-gradient(135deg,#2E7D32,#43A047);
+
+    border-radius:20px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+    transition:.35s;
+}
+
+.clock:hover{
+    transform:translateY(-8px);
+}
+
+#time{
+    font-size:48px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+#day{
+    margin-top:10px;
+    font-size:17px;
+    color:rgba(255,255,255,.85);
+}
+#Location{
+    height:50px;
+    position:absolute;
+    left:30px;
+    top:215px;
+}

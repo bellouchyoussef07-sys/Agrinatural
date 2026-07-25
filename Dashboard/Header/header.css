@@ -1,0 +1,279 @@
+ *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        
+    }
+
+    #menu-btn{
+        position:absolute;
+
+        top:10px;
+        left:20px;
+
+        width:50px;
+        height:50px;
+
+        border:none;
+        background:#2E7D32;
+        color:white;
+        font-size:24px;
+        border-radius:12px;
+        z-index:1001;
+        transition:.3s;
+        padding-bottom:4px;
+    }
+
+    #menu-btn:hover{
+
+        background:#1B5E20;
+
+    }
+
+
+    #menu{
+
+        position:fixed;
+        top:0;
+        left:-280px;
+        width:280px;
+        height:100vh;
+        background: #2F7D32;
+        color:white;
+        box-shadow:5px 0 30px rgba(0,0,0,.15);
+        padding:30px;
+        transition:.35s;
+        z-index:2000;
+        border-top-right-radius:25px;
+    border-bottom-right-radius:25px;
+    }
+
+    #menu.Active{
+        left:0px; /* le menu est cachée a gauche */
+    }
+
+    #menu h2{
+        color:#2E7D32;
+        margin-bottom:40px;
+        margin-left:80px;
+
+    }
+
+    #menu ul{
+        list-style:none;
+    }
+
+    #menu li{
+        margin:30px 0;
+        
+    }
+
+
+    #menu a{
+        text-decoration:none;
+        color:white;
+        font-size:12px;
+        font-weight:530;
+        transition:.3s;
+        font-family: "Poppins", sans-serif;
+
+    }
+
+
+    #menu li a:hover{
+
+    background:rgba(255,255,255,.12);
+
+
+        border:1px solid rgba(255,255,255,.15);
+
+        transform:translateX(6px);
+        padding-left:10px;
+        padding-top:  10px;
+        padding-bottom: 15px;
+        padding-right:90px;
+
+        border-radius:20px;
+
+    }
+
+    .hidden{
+        display: none;
+    }
+    /*---------------Overlay---------------------------*/
+
+    #overlay{
+
+        position:fixed;
+        top:0;
+        left:0;
+
+        width:100%;
+        height:100%;
+        background:rgba(0,0,0,.30);
+
+        opacity:0;
+        visibility:hidden;
+
+        transition:.35s;
+        z-index:999;
+
+    }
+
+    #overlay.Active{
+
+        opacity:1;
+        visibility:visible;
+
+    }
+    #logo{
+        width:120px;
+        margin-left:-30px;
+        margin-top:-30px;
+    }
+    #menu-quitter{
+        background: transparent;
+        border: none;
+        color: rgba(255, 255, 255, 0.393);
+        font-size: 40px;
+
+    position:absolute;
+    left:200px;
+    top:35px;
+        
+    }
+
+    #menu-quitter:hover{
+        color: white;
+        transition: 0.3s;
+    }
+    .ligne{
+        border:1px solid  rgba(255,255,255,.15);;
+        width:100%;
+        
+    }
+
+    #compte{
+        display:flex;
+        justify-content:space-around;
+
+    }
+    #profil{
+        height:60px;
+        margin-left:-40px;
+        margin-top:5px;
+    }
+    #info{
+        margin-top : 20px;
+        margin-left:-20px;
+    }
+
+
+    .logo_page{
+        width:100px;
+        height:110px;
+        margin-left:70px;
+        margin-top:-17px;
+
+    }
+
+    .Title{
+        margin-top:-17px;
+        margin-left:10px;
+
+    }
+
+    #Agri{
+        font-weight : 700;
+        font-size : 22px;
+        color:rgb(0, 128, 38);
+        margin-top:25px;
+        font-family: 'Outfit', sans-serif;
+        
+    }
+
+    #page{
+    
+        color :gray;
+        font-size:15px;
+        margin-top:10px;
+
+    }
+
+    header{
+        display:flex;
+        justify-content: space-around;
+        top:0;
+        left:0;
+        position:fixed;
+        top:0;
+        height: 70px;
+        width:100%;
+        background:rgba(255,255,255,.75);
+        backdrop-filter:blur(18px);
+        background: #FCFDFB;
+
+         z-index: 1000;
+        box-shadow: 0 4px 15px rgba(0,0,0,.08);
+
+    }
+    h5{
+        margin-top:5px;
+    }
+    #mode_nuit {
+        
+        height:30px;
+        margin-top:22px;
+    
+    }
+    #notification{
+        
+        height:30px;
+        margin-top:22px;
+        
+    }
+
+
+    .cercle{
+        width:37px;
+        height:37px;
+        background-color:green;
+        border-radius:50%;
+        margin-top:20px;
+        margin-right:10px;
+        
+    }
+    .cercle p {
+        text-align:center;
+
+        margin-top:10px;
+        color:#fff;
+        font-weight:600;
+    }
+    /*------------------ Rechercher -----------------------------*/
+    #search{
+        position: relative;
+        width: 300px;
+        margin-left:450px;
+        margin-top: 20px;
+    }
+
+    #search input{
+        width: 100%;
+        height: 32px;
+        border: none;
+        border-radius: 20px;
+        padding: 15px 15px 15px 50px; /* espace pour l'icône */
+        font-size: 17px;
+        box-shadow: 0 0 10px rgba(0,0,0,.15);
+        box-sizing: border-box;
+    }
+
+    #search img{
+        position: absolute;
+        left: 18px;              /* Position de l'icône */
+        top:   8%;
+        width: 20px;
+        height: 20px;
+        pointer-events: none;
+    }

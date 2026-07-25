@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../Dashboard/Header/header.css">
+    <link rel="stylesheet" href="section_1.css">
+    <link rel="stylesheet" href="section_2.css">
+    <link rel="stylesheet" href="../Table/table.css">
+</head>
+<body>
+
+    <div id="header"></div>
+
+
+
+    <div id="section_1">
+         <section id="head">
+        <div>
+            <img id="logo_list" src="../../image/logo_list.png">
+        </div>
+
+        <div id="titre">
+            <h2>Liste de Lots</h2>
+            <h3>Consulter et gérer tous vos lots de production</h3>
+        </div>
+
+    </section>
+
+
+    <section id="container">
+
+        <div class="box" style="background: linear-gradient(135deg,#E8F5E9,#FFFFFF);">
+            <div>
+            <img id="img1" src="../../image/lot.png">
+            </div>
+            <div>
+            <p class="nombre">54</p>
+            <p class="info">Total des Lots</p>
+                </div>
+        </div>
+        
+        <div class="box" style="background: linear-gradient(135deg,#DFF6E4,#FFFFFF);">
+            <div>
+            <img id="img2" src="../../image/lot_cours.png">
+            </div>
+            <div>
+            <p class="nombre">100</p>
+            <p class="info">Lots en cours</p>
+                </div>
+        </div>
+
+        <div class="box" style="background: linear-gradient(135deg,#FFF8E1,#FFFFFF);">
+             <div>
+            <img id="img3" src="../../image/pret_recolt.png">
+            </div>
+            <div>
+            <p class="nombre">20</p>
+            <p class="info">Prétes pour récolte</p>
+                </div>
+        </div>
+
+        <div class="box" style="background: linear-gradient(135deg,#FDECEC,#FFFFFF);">
+             <div>
+            <img id="img4" src="../../image/attente.png">
+            </div>
+            <div>
+            <p class="nombre">10</p>
+            <p class="info">En alerte</p>
+                </div>
+        </div>
+    </section>
+    
+
+
+    </div id="section_2">
+    <section>
+
+        <div id="header">
+            <img src="../../image/logo_search.png" id="logo_search">
+            <h2>Rechercher un lot ...</h2>
+        </div>
+<form  id="formFiltre" >
+        <div id="Informa">
+
+            <div class="input-gr">
+            <label>Culture </label><br>
+            <select class="Select" name="culture">
+                <option selected disabled>Tous</option>
+                <option>Tomate ronde</option>
+                <option>Tomate choktail</option>
+                <option>Tomate cherry</option>
+                <option>Poivron rouge</option>
+                <option>Poivron vert</option>
+                <option>Concombre</option>
+                <option>Fraise</option>
+                <option>Orange</option>
+                <option>Citron</option>
+                <option>Pastéque</option>
+                <option>Pomme de terre</option>
+            </select>
+            </div>
+
+            <div class="input-gr">
+            <label>Mode de culture </label><br>
+            <select class="Select" name="mode">
+                <option selected disabled>Tous</option>
+                <option>Pleine terre</option>
+                <option>Sous serre</option>
+                
+            </select>
+            </div>
+
+            <div class="input-gr">
+            <label>Statut </label><br>
+            <select class="Select" name="statut">
+                <option selected disabled>Tous</option>
+                <option>En cours</option>
+                <option>Prétes a récolte</option>
+                <option>En alerte</option>
+            </select>
+            </div>
+
+            <div>
+                <button id="filtre" name="search">Filtrer</button>
+            </div>
+
+
+        </div>
+        </form>
+</section>
+
+
+
+    <div id="table"></div>
+
+
+    <script src="section_2.js"></script>
+
+
+    <script>
+const form = document.getElementById("formFiltre");
+
+form.addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    const data = new FormData(form);
+
+    const submitter = e.submitter;
+
+    if (submitter && submitter.name) {
+        data.append(submitter.name, submitter.value);
+    }
+
+    fetch("/projet_Agrinatural/list/Table/table.php", {
+        method: "POST",
+        body: data
+    })
+    .then(response => response.text())
+    .then(html => {
+        document.getElementById("table").innerHTML = html;
+    });
+
+});
+    </script>
+    
+    <script src="List1.js"></script>
+</body>
+</html>

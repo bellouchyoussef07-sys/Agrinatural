@@ -1,0 +1,98 @@
+#head{
+    margin-top:110px;
+    margin-left:-2px;
+}
+.box{
+  
+    border-radius:22px;
+    margin-left:5px;
+    padding:20px;
+    width:250px;
+    border:1px solid rgba(34,197,94,.15);
+    width:280px;
+    box-shadow:
+    0 10px 30px rgba(15,23,42,.06);
+
+    transition:.35s ease;
+
+ 
+    display:flex;
+    justify-content: space-around;
+
+    box-shadow:
+0 12px 35px rgba(34,197,94,.10);
+
+}
+
+#img1{
+    width:70px;
+    height:55px;
+    margin-top:-5px;
+}
+
+#container{
+    display:flex;
+    justify-content:space-around;
+    margin-top:20px;
+}
+
+.nombre{
+    margin-left:5px;
+   
+    font-size:30px;
+    font-weight:700;
+}
+
+.info{
+    margin-top:5px;
+    margin-left:5px;
+    font-size:18px;
+    font-weight:900;
+    color:grey;
+
+}
+#img2{
+    width:60px;
+    height:73px;
+    margin-top:-14px;
+}
+#img3{
+    width:58px;
+    height:65px;
+    margin-top:-5px;
+}
+#img4{
+    width:60px;
+    height:60px;
+    margin-top:0px;
+}
+
+#logo_list{
+    width:90px;
+    margin-left:0px;
+    margin-top:10px;
+    
+  
+}
+#titre{
+   
+    margin-top:-95px;
+}
+#titre h2{
+    margin-left:100px;
+    color:#17352B;
+    font-weight:700;
+    margin-top:16px;
+    color:green;
+    font-family: 'Outfit', sans-serif;
+}
+#titre h3{
+    
+    margin-left:100px;
+    color:#8A9690;
+    font-size:15px;
+    margin-top:15px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    
+}

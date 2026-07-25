@@ -1,0 +1,571 @@
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    
+}
+
+body{
+    background:#F7FAF7;
+}
+
+
+
+#menu-btn{
+    position:absolute;
+
+    top:10px;
+    left:20px;
+
+    width:50px;
+    height:50px;
+
+    border:none;
+    background:#2E7D32;
+    color:white;
+    font-size:24px;
+    border-radius:12px;
+    z-index:1001;
+    transition:.3s;
+    padding-bottom:4px;
+}
+
+#menu-btn:hover{
+
+    background:#1B5E20;
+
+}
+
+
+#menu{
+
+    position:fixed;
+    top:0;
+    left:-280px;
+    width:280px;
+    height:100vh;
+    background: #2F7D32;
+    color:white;
+    box-shadow:5px 0 30px rgba(0,0,0,.15);
+    padding:30px;
+    transition:.35s;
+    z-index:1000;
+    border-top-right-radius:25px;
+border-bottom-right-radius:25px;
+}
+
+#menu.active{
+    left:0px; /* le menu est cachée a gauche */
+}
+
+#menu h2{
+    color:#2E7D32;
+    margin-bottom:40px;
+    margin-left:80px;
+
+}
+
+#menu ul{
+    list-style:none;
+}
+
+#menu li{
+    margin:30px 0;
+    
+}
+
+
+#menu a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:530;
+    transition:.3s;
+    font-family: "Poppins", sans-serif;
+
+}
+
+
+#menu li a:hover{
+
+   background:rgba(255,255,255,.12);
+
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transform:translateX(6px);
+    padding-left:10px;
+    padding-top:  10px;
+    padding-bottom: 15px;
+    padding-right:90px;
+
+    border-radius:20px;
+
+}
+
+.hidden{
+    display: none;
+}
+/*---------------Overlay---------------------------*/
+
+#overlay{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.30);
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.35s;
+    z-index:999;
+
+}
+
+#overlay.active{
+
+    opacity:1;
+    visibility:visible;
+
+}
+#logo{
+    width:120px;
+    margin-left:-30px;
+    margin-top:-30px;
+}
+#menu-quitter{
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.393);
+    font-size: 40px;
+
+   position:absolute;
+   left:200px;
+   top:35px;
+    
+}
+
+#menu-quitter:hover{
+     color: white;
+     transition: 0.3s;
+}
+.ligne{
+    border:1px solid  rgba(255,255,255,.15);;
+    width:100%;
+    
+}
+
+#compte{
+    display:flex;
+    justify-content:space-around;
+
+}
+#profil{
+    height:60px;
+    margin-left:-40px;
+    margin-top:5px;
+}
+#info{
+    margin-top : 20px;
+    margin-left:-20px;
+}
+
+
+
+
+/*-----------------  Page : ---------------------*/
+
+.logo_page{
+    width:100px;
+    height:110px;
+    margin-left:70px;
+    margin-top:-17px;
+
+}
+
+.Title{
+    margin-top:14px;
+    margin-left:10px;
+
+}
+
+#Agri{
+    font-weight : 600;
+    font-size : 20px;
+    color:rgb(0, 128, 38);
+    
+}
+
+#Dashboard{
+    margin-top : 10px;
+    color :gray;
+    font-size:15px;
+
+}
+
+header{
+    display:flex;
+    justify-content: space-around;
+    
+    background:#F4F8F2;
+    position:fixed;
+    height: 90px;
+   
+
+}
+h5{
+    margin-top:5px;
+}
+#mode_nuit , #notification{
+    
+    height:30px;
+    margin-top:22px;
+}
+
+.cercle{
+    width:37px;
+    height:37px;
+    background-color:green;
+    border-radius:50%;
+    margin-top:20px;
+}
+.cercle p {
+    text-align:center;
+    padding-top:12px;
+    color:#fff;
+    font-weight:600;
+}
+
+
+/*------------------ Rechercher -----------------------------*/
+#search{
+    position: relative;
+    width: 300px;
+    margin-left:450px;
+    margin-top: 20px;
+}
+
+#search input{
+    width: 100%;
+    height: 32px;
+    border: none;
+    border-radius: 20px;
+    padding: 15px 15px 15px 50px; /* espace pour l'icône */
+    font-size: 17px;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+    box-sizing: border-box;
+}
+
+#search img{
+    position: absolute;
+    left: 18px;              /* Position de l'icône */
+    top:   8%;
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+/*----------------- Méteo -----------------------------------*/
+.weather{
+    width:850px;
+    height:210px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-image:url("nature.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border-radius:28px;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+    color:#fff;
+    overflow:hidden;
+    position:relative;
+    margin-left:380px;
+    margin-top:50px;
+}
+
+.weather::before{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    top:-140px;
+    right:-120px;
+}
+
+.weather::after{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    left:-90px;
+    bottom:-90px;
+}
+
+.leftWeather{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    z-index:2;
+}
+
+#icon{
+    width:80px;
+    height:80px;
+    margin-top:-100px;
+}
+
+.location p{
+    font-size:16px;
+    color:rgba(255,255,255,.75);
+    margin-bottom:8px;
+}
+
+.location h3{
+    font-size:34px;
+    font-weight:700;
+}
+
+#temperature{
+    font-size:72px;
+    font-weight:300;
+    line-height:1;
+    margin-top:15px;
+}
+
+.status{
+    font-size:24px;
+    color:rgba(255,255,255,.85);
+    margin-top:10px;
+}
+
+.info{
+    display:flex;
+    gap:18px;
+    z-index:2;
+}
+
+.box{
+    width:130px;
+    height:145px;
+    border-radius:22px;
+    background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.35s;
+}
+
+.box:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,.20);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.box i{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.box p:nth-child(2){
+    font-size:28px;
+    font-weight:700;
+}
+
+.box span{
+    margin-top:8px;
+    font-size:15px;
+    color:rgba(255,255,255,.75);
+}
+
+/*-----------Quelque information de Farme ---------------------*/
+
+
+#name_date{
+   margin-top:20px;
+
+}
+.box_0{
+    border:1px solid rgba(46,125,50,.08);
+    height:230px;
+    width:290px;
+    border-radius:20px;
+    background-color:#FCFDFB;
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition: transform 0.35s ease;
+    transform: translateY(0);
+        }
+
+
+.box_0:hover{
+    transform:translateY(-12px);
+
+    transition:.35s;
+}
+
+
+.box_0 .Titre{
+    font-size:24px;
+    font-weight:700;
+    color:rgba(0, 128, 0, 0.829);
+    text-align:center;
+    margin-top:-60px;
+    margin-left:30px;
+        }
+.box_0 .nombre{
+    text-align:center;
+    margin-top:10px;
+    font-size:40px;
+    font-weight:800;
+    margin-left:25px;
+        }
+
+.box_0 .cmt{
+    color:gray;
+    font-size:17px;
+    font-weight:600;
+    margin-top:30px;
+    margin-left:25px;
+}
+
+#container_1{
+    margin-top:60px;
+    display:flex;
+    justify-content: space-around;
+    margin-left:20px;
+    margin-right:20px;
+        }
+ #img1{
+    height:70px;
+    margin-left:20px;
+    margin-top:30px;
+    }
+.box_0 .img2{
+    height:45px;
+    margin-left:230px;
+    margin-top:-40px;
+}
+
+/* -------------- Les données en  graph ------------------------------- */
+#productionChart_1{
+    margin-top:20px;
+}
+#Chart_1{
+    border:1px solid #FCFDFB;
+    margin-top:50px;
+    border-radius:20px;
+    width:60% ;
+    margin-left:20px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    height:430px;
+}
+#Chart_1 p{
+    font-size:20px;
+    margin-top:20px;
+    margin-left:20px;
+    font-weight:700;
+
+}
+
+#Circle{
+    border:1px solid #FCFDFB;
+    margin-top:50px;
+    height:430px;
+    border-radius:20px;
+    width:40% ;
+     margin-left:30px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    margin-right:20px;
+}
+
+#Circle p{
+    font-size:20px;
+    margin-top:20px;
+    margin-left:20px;
+    font-weight:700;
+
+}
+
+#cropChart{
+    margin-top:45px;
+}
+
+#graph_1{
+    display:flex;
+    justify-content:space-around;
+    /*border:1px solid none;
+    border-radius:28px;
+    margin-top:70px;
+    box-shadow:
+    0 4px 8px rgba(0,0,0,.08),
+    0 12px 30px rgba(0,0,0,.12);
+        
+    background:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0,0,0,.12);
+    margin-left:20px;
+    margin-right:20px; 
+    height:530px; 
+   */ 
+}
+
+#Chart_2{
+    margin-top:10px;
+    margin-left:10px;
+    width:47%;
+    border:1px solid #FCFDFB;
+    border-radius:20px;
+    height:380px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    
+}
+#productionChart_2{
+    margin-top:25px;
+    padding-left:20px;
+}
+
+
+#Chart_3{
+    width:50%;
+    margin-top:10px;
+    height:380px;
+    border:1px solid #FCFDFB;
+    border-radius:20px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    padding-left:10px;
+    padding-right:10px;
+    
+}
+#harvestChart{
+    margin-top:10px;
+}
+#Chart_2 p,
+#Chart_3 p {
+    margin-left:20px;
+    margin-top:20px;
+    font-size:20px;
+    font-weight:700;
+
+}
+
+#graph_2{
+    display:flex;
+    justify-content: space-around;
+}

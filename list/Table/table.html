@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="table.css">
+</head>
+<body>
+    <table>
+    <thead>
+        <tr>
+            <th>Id de Lot</th>
+            <th>CNIE</th>
+            <th>Culture</th>
+            <th>Parcelle</th>
+            <th>Date</th>
+            <th>Surface</th>
+            <th>Plantes</th>
+            <th>Mode</th>
+            <th>Statut</th>
+        </tr>
+    </thead>
+
+    <tbody id="tbodyLot">
+
+    </tbody>
+</table>
+
+<script >
+        fetch("table.php")
+.then(response => response.text())
+.then(data => {
+
+    document.getElementById("tbodyLot").innerHTML = data;
+
+});
+</script>
+</body>
+</html>

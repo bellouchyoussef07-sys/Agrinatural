@@ -1,0 +1,160 @@
+.box_0{
+    border:1px solid rgba(46,125,50,.08);
+    height:230px;
+    width:290px;
+    border-radius:20px;
+    background-color:#FCFDFB;
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition: transform 0.35s ease;
+    transform: translateY(0);
+        }
+
+
+.box_0:hover{
+    transform:translateY(-12px);
+
+    transition:.35s;
+}
+
+
+.box_0 .Titre{
+    font-size:24px;
+    font-weight:700;
+    color:rgba(0, 128, 0, 0.829);
+    text-align:center;
+    margin-top:-60px;
+    margin-left:30px;
+        }
+.box_0 .nombre{
+    text-align:center;
+    margin-top:10px;
+    font-size:40px;
+    font-weight:800;
+    margin-left:25px;
+        }
+
+.box_0 .cmt{
+    color:gray;
+    font-size:17px;
+    font-weight:600;
+    margin-top:30px;
+    margin-left:25px;
+}
+
+#container_1{
+    margin-top:25px;
+    display:flex;
+    justify-content: space-around;
+    margin-left:20px;
+    margin-right:20px;
+        }
+ .img1{
+    
+    margin-left:20px;
+    margin-top:30px;
+    }
+.box_0 .img2{
+    height:45px;
+    margin-left:230px;
+    margin-top:-40px;
+}
+
+/* -------------- Les données en  graph ------------------------------- */
+#productionChart_1{
+    margin-top:20px;
+}
+#Chart_1{
+    border:1px solid #FCFDFB;
+    margin-top:50px;
+    border-radius:20px;
+    width:60% ;
+    margin-left:20px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    height:430px;
+}
+#Chart_1 p{
+    font-size:20px;
+    margin-top:20px;
+    margin-left:20px;
+    font-weight:700;
+
+}
+
+#Circle{
+    border:1px solid #FCFDFB;
+    margin-top:50px;
+    height:430px;
+    border-radius:20px;
+    width:40% ;
+     margin-left:30px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    margin-right:20px;
+}
+
+#Circle p{
+    font-size:20px;
+    margin-top:20px;
+    margin-left:20px;
+    font-weight:700;
+
+}
+
+#cropChart{
+    margin-top:45px;
+}
+
+#graph_1{
+    display:flex;
+    justify-content:space-around;
+    
+}
+
+#Chart_2{
+    margin-top:10px;
+    margin-left:10px;
+    width:47%;
+    border:1px solid #FCFDFB;
+    border-radius:20px;
+    height:380px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    
+}
+#productionChart_2{
+    margin-top:25px;
+    padding-left:20px;
+}
+
+
+#Chart_3{
+    width:50%;
+    margin-top:10px;
+    height:380px;
+    border:1px solid #FCFDFB;
+    border-radius:20px;
+    background-color:#FCFDFB;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    padding-left:10px;
+    padding-right:10px;
+    
+}
+#harvestChart{
+    margin-top:10px;
+}
+#Chart_2 p,
+#Chart_3 p {
+    margin-left:20px;
+    margin-top:20px;
+    font-size:20px;
+    font-weight:700;
+
+}
+
+#graph_2{
+    display:flex;
+    justify-content: space-around;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="section2.css">
+</head>
+<body>
+    </div>
+    <section id="container_1">
+
+        <div class="box_0">
+            <img class="img1" src="../../image/re_prevue.png" style="height:80px">
+            <p class="Titre">Récolte <br>prévue</p>
+            <p class="nombre"> 120 </p>
+           <p class="cmt">Récoltes planifiées</p>
+           <img src="../../image/augmentation.png" class="img2">
+            
+        </div>
+
+        <div class="box_0">
+            <img class="img1" src="../../image/re_terminer.png" style="height:70px;">
+            <p class="Titre" style="margin-top:-50px;">Récolte <br>Términée</p>
+            <p class="nombre"> 36 </p>
+            <p class="cmt">Récoltes complétées</p>
+            <img src="../../image/acceptation.png" class="img2" >
+            
+        </div>
+
+        <div class="box_0">
+            <img class="img1" src="../../image/Lots_cree.png" style="height:80px">
+            <p class="Titre">Lots <br>crées</p>
+            <p class="nombre"> 4 </p>
+            <p class="cmt">Lots enregistrées</p>
+            <img src="../../image/ajouter.png" class="img2">
+        </div>
+
+        <div class="box_0">
+            <img class="img1" src="../../image/lots_attent.png" style="height:80px">
+            <p class="Titre">Lots en <br>attentes</p>
+            <p class="nombre"> 120 </p>
+           <p class="cmt">En attentes de traitement</p>
+           <img src="../../image/attente.png" class="img2">
+        </div>
+
+
+    </section>
+
+
+    <section id="graph_1">
+     
+        
+    <!-- graphe chronique -->
+
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <div id="Chart_1">
+    <p>Production hebdomadaire par catégorie</p>
+    <div id="productionChart_1"></div></div>
+
+
+    <!-- graphe circulaire-->
+    <div id="Circle">
+       <p>Répartition des cultures</p>
+        <div id="cropChart"></div>
+    </div>
+    </section >
+
+
+    <section id="graph_2">
+    
+    <!-- graphe chronique 2-->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <div id="Chart_2">
+    <p>Monthly Production vs Target</p>
+    <canvas id="productionChart_2"></canvas>
+    </div>
+
+
+    
+
+     <!-- graphe chronique 3-->
+    <div id="Chart_3">
+        <p>Harvest Progress (6 Weeks)</p><br>
+    <canvas id="harvestChart"></canvas>
+
+    </div>
+
+    </section>
+<script src="section2.js"></script>
+</body>
+</html>

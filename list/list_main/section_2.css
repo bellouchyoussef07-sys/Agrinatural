@@ -1,0 +1,118 @@
+#header{
+    margin-top:-50px;
+}
+
+
+
+#logo_search{
+    width:130px;
+    margin-left:-20px;
+    
+}
+h2{
+    margin-left:100px;
+    margin-top:-60px;
+    color:#17352B;
+    font-weight:700;
+    
+    color:green;
+    font-family: 'Outfit', sans-serif;
+
+}
+
+#Informa{
+    display:flex;
+    justify-content: space-around;
+    margin-top:30px;
+}
+
+.input-gr label{
+
+   
+
+    font-weight:600;
+
+    color:#365B4B;
+    font-size:18px;
+
+}
+
+
+.Select{
+    height:58px;
+    width:300px;
+    border-radius:18px;
+
+    border:1px solid #DCE7DF;
+
+    background:#F8FBF9;
+
+    padding:0 18px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.35s;
+    color:gray;
+
+
+}
+
+.Select.selected {
+    color: #000;
+}
+
+
+
+
+.input-gr .Select:hover{
+
+    background:white;
+
+}
+
+
+.input-gr .Select:focus{
+
+    background:white;
+
+    border-color:#23A559;
+
+    box-shadow:0 0 0 5px rgba(35,165,89,.12);
+
+    transform:translateY(-2px);
+
+}
+section{
+    margin-top:50px;
+}
+
+#filtre{
+    width: 150px;
+    height: 54px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    margin-top: 24px;
+    margin-right: 40px;
+    box-shadow: 0 5px 15px rgba(34, 197, 94, 0.28);
+    transition: all 0.35s ease;
+}
+
+#filtre:hover{
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 35px rgba(22, 163, 74, 0.4);
+}
+
+#filtre:active{
+    transform: scale(0.97);
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.25);
+}
+
